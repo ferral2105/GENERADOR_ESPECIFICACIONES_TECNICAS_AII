@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Variables de entorno y secretos
+.env
+.streamlit/secrets.toml
+
+# Archivos temporales y salidas generadas
+salidas/*
+!salidas/.gitkeep
+*.tmp
+*.log
+
+# Copia duplicada en raíz (se usa banco/PARTIDAS AII.xls)
+/PARTIDAS AII.xls
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
